@@ -1,3 +1,3 @@
 ## Resources
 
-* <Tax Exemption Codes>
+* [Tax Exemption Codes](https://github.com/assoft-portugal/SAF-T-AO/wiki/Tax-Exemption-Codes)
