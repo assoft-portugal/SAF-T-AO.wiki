@@ -4,8 +4,7 @@
     <TaxExemptionCode>MXX</TaxExemptionCode>
 ```
 
-
-### List of all possible e tax exemption codes:
+List of all possible e tax exemption codes:
 
 | TaxExemptionCode | TaxExemptionReason                        |
 |------------------|-------------------------------------------|
