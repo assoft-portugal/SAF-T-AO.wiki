@@ -1,4 +1,11 @@
-List of possible tax exemption codes.
+**XML Example**
+```xml
+    <TaxExemptionReason>string</TaxExemptionReason>
+    <TaxExemptionCode>MXX</TaxExemptionCode>
+```
+
+
+### List of all possible e tax exemption codes:
 
 | TaxExemptionCode | TaxExemptionReason                        |
 |------------------|-------------------------------------------|
