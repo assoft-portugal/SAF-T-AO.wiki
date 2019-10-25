@@ -1,4 +1,3 @@
 ## Resources
 
-* [Tax Exemption Codes](Tax-Exemption-Codes.md)
-* [XSD Diagram](xsd-diagram\SAFTAO1.01_01.html)
+* [Tax Exemption Codes](https://github.com/assoft-portugal/SAF-T-AO/wiki/Tax-Exemption-Codes)
