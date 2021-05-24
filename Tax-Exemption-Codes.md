@@ -1,7 +1,7 @@
 ## XML Example
 
 ```xml
-<TaxExemptionReason>IVA - Regime de Exclusão</TaxExemptionReason>
+<TaxExemptionReason>IVA – Regime de Exclusão</TaxExemptionReason>
 <TaxExemptionCode>M04</TaxExemptionCode>
 ```
 
