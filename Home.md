@@ -4,8 +4,8 @@ Este schema XML define a estrutura para o Ficheiro de Auditoria Standard para Fi
 
 # Namespace
 
-* Namespace Alvo: `urn:OECD:StandardAuditFile-Tax:AO_1.01_01`
-* Namespace do Esquema XML: http://www.w3.org/2001/XMLSchema
+* **Namespace Alvo**: `urn:OECD:StandardAuditFile-Tax:AO_1.01_01`
+* **Namespace do Esquema XML**: http://www.w3.org/2001/XMLSchema
 
 # Estrutura
 
@@ -13,8 +13,8 @@ Este schema XML define a estrutura para o Ficheiro de Auditoria Standard para Fi
 
 O elemento raiz do esquema que contém os dados necessários para o ficheiro de auditoria.
 
-* Tipo: `xs:complexType`
-* Descrição: Este elemento encapsula todos os dados do ficheiro de auditoria, incluindo cabeçalho, dados mestres, contabilidade e documentos de faturação. 
+* **Tipo**: `xs:complexType`
+* **Descrição**: Este elemento encapsula todos os dados do ficheiro de auditoria, incluindo cabeçalho, dados mestres, contabilidade e documentos de faturação. 
 
 ### Subelementos: 
 
@@ -27,15 +27,15 @@ O elemento raiz do esquema que contém os dados necessários para o ficheiro de 
 
 Contém metadados sobre o ficheiro de auditoria, como a versão, autor e data de criação.
 
-* Tipo: `xs:complexType`
-* Descrição: Este elemento fornece informações essenciais sobre o ficheiro de auditoria, incluindo detalhes da empresa e do software utilizado.
+* **Tipo**: `xs:complexType`
+* **Descrição**: Este elemento fornece informações essenciais sobre o ficheiro de auditoria, incluindo detalhes da empresa e do software utilizado.
 
 ## MasterFiles
 
 Contém dados mestre, como contas do livro razão, clientes, fornecedores, produtos e tabelas de imposto.
 
-* Tipo: `xs:complexType`
-* Descrição: Este elemento agrupa todos os ficheiros mestres necessários para a auditoria.
+* **Tipo**: `xs:complexType`
+* **Descrição**: Este elemento agrupa todos os ficheiros mestres necessários para a auditoria.
 
 ### Subelementos: 
 
@@ -49,9 +49,11 @@ Contém dados mestre, como contas do livro razão, clientes, fornecedores, produ
 
 Contém entradas para o livro razão geral, detalhando todas as transações financeiras.
 
-* Tipo: `xs:complexType`
-* Descrição: Este elemento regista todas as entradas do livro razão geral.
-* Subelementos: 
+* **Tipo**: `xs:complexType`
+* **Descrição**: Este elemento regista todas as entradas do livro razão geral.
+
+### Subelementos: 
+
 * Journal: Diário.
 * Transaction: Transações.
 
@@ -59,8 +61,8 @@ Contém entradas para o livro razão geral, detalhando todas as transações fin
 
 Contém documentos de faturação, como faturas de vendas, faturas de compras e movimentação de mercadorias.
 
-* Tipo: `xs:complexType`
-* Descrição: Este elemento agrupa todos os documentos de origem necessários para a auditoria.
+* **Tipo**: `xs:complexType`
+* **Descrição**: Este elemento agrupa todos os documentos de origem necessários para a auditoria.
 
 ### Subelementos: 
 
